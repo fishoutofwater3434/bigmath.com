@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Slowroads.io Launcher</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #202020;
+      color: #ffffff;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #333;
+      padding: 10px;
+    }
+
+    iframe {
+      width: 90%;
+      height: 80vh;
+      border: none;
+      margin-top: 10px;
+    }
+
+    .controls {
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .info {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1> Slowroads.io Launcher</h1>
+    <p>Drive endlessly. Relax. Enjoy the scenery.</p>
+  </header>
+
+  <iframe src="https://slowroads.io" title="Slowroads Game"></iframe>
+
+  <div class="controls">
+    <button onclick="reloadGame()"> Reload Game</button>
+    <button onclick="openInNewTab()"> Open in New Tab</button>
+  </div>
+
+  <div class="info">
+    <p>Use arrow keys or WASD to drive. Press "C" to change the camera angle.</p>
+  </div>
+
+  <script>
+    function reloadGame() {
+      document.querySelector("iframe").src = "https://slowroads.io";
+    }
+
+    function openInNewTab() {
+      window.open("https://slowroads.io", "_blank");
+    }
+  </script>
+
+</body>
+</html>
